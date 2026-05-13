@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 效能全景图 | 新城控股 2026</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="canvas-container">
+    <canvas id="bgCanvas"></canvas>
+  </div>
+  <div class="gradient-overlay"></div>
+  <div class="hero-cursor" id="heroCursor"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">🏢</span>
+          <span class="logo-text">新城控股 AI效能</span>
+        </div>
+        <nav class="nav">
+          <a href="#hero" class="nav-link active">首页</a>
+          <a href="#featured" class="nav-link">精选案例</a>
+          <a href="#heatmap" class="nav-link">热力图</a>
+          <a href="#cases" class="nav-link">全部案例</a>
+        </nav>
+        <div class="header-actions">
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="搜索案例...">
+            <span class="search-icon">🔍</span>
+          </div>
+          <button class="btn-primary" id="voteBtnHeader">
+            <span>🎯 投票</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-tag">
+        <span class="pulse-dot"></span>
+        XCGG 2026 AI+ EFFICIENCY
+      </div>
+      <h1 class="hero-title">
+        <span class="gradient-text">AI 效能全景图</span>
+      </h1>
+      <p class="hero-subtitle">新城控股 2026 AI+效能大赛 · 30个入围案例一览</p>
+
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="30">0</div>
+          <div class="stat-label">入围案例</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="15">0</div>
+          <div class="stat-label">业务职能</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="10">0</div>
+          <div class="stat-label">覆盖区域</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100">0</div>
+          <div class="stat-label">AI赋能覆盖%</div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="arrow"></div>
+        <span>向下探索</span>
+      </div>
+    </section>
+
+    <!-- Featured Cases Section -->
+    <section class="featured-cases" id="featured">
+      <div class="section-header animate-in">
+        <div class="section-title">
+          <span class="icon">✨</span>
+          精选案例
+        </div>
+        <div class="section-subtitle">五大好评案例 · 重点推荐</div>
+      </div>
+
+      <div class="featured-grid" id="featuredGrid">
+      </div>
+    </section>
+
+    <!-- Heatmap Section -->
+    <section class="section" id="heatmap">
+      <div class="section-header animate-in">
+        <div class="section-title">
+          <span class="icon">🔥</span>
+          业务职能覆盖热力图
+        </div>
+        <div class="section-subtitle">按案例数量划分的热度分布</div>
+      </div>
+
+      <div class="heatmap-section animate-in">
+        <div class="heatmap-grid" id="heatmapGrid">
+        </div>
+      </div>
+    </section>
+
+    <!-- All Cases Section -->
+    <section class="section" id="cases">
+      <div class="section-header animate-in">
+        <div class="section-title">
+          <span class="icon">📌</span>
+          案例详情
+        </div>
+        <div class="section-subtitle">按业务职能分组展示</div>
+      </div>
+
+      <div class="functions-grid" id="casesGrid">
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="brand">新城控股</span> · 2026 AI+效能大赛组委会 · AI效能全景图 · 内部传播专用
+    </footer>
+  </div>
+
+  <!-- Case Detail Modal -->
+  <div class="modal-overlay" id="caseModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-content" id="modalContent">
+      </div>
+    </div>
+  </div>
+
+  <!-- Poster Template (Hidden) -->
+  <div class="poster-container" id="posterTemplate">
+    <div class="poster" id="poster">
+      <div class="poster-header">
+        <div class="poster-logo">🏢 新城控股</div>
+      </div>
+      <div class="poster-image" id="posterImage"></div>
+      <div class="poster-content">
+        <div class="poster-title" id="posterTitle"></div>
+        <div class="poster-meta" id="posterMeta"></div>
+        <div class="poster-divider"></div>
+        <div class="poster-highlights" id="posterHighlights"></div>
+        <div class="poster-divider"></div>
+        <div class="poster-votes" id="posterVotes"></div>
+      </div>
+      <div class="poster-qr-section">
+        <div class="poster-qr" id="posterQR">
+          <div class="qr-placeholder">📱</div>
+        </div>
+        <div class="poster-qr-text">扫码投票</div>
+      </div>
+      <div class="poster-footer">
+        新城控股 2026 AI+效能大赛
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/cases-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

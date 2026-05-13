@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+server.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Browser
+*.crdownload
+
+# Large documents
+*.pdf
+*.pptx
+*.ppt
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.zip
+*.rar
+*.7z
+
+# Archives and large binaries
+*.bin
+*.exe
+*.dmg
+*.pkg
